@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
-<title id="title">Illustrated coastal maritime campus</title><desc id="desc">A refined editorial illustration of a modern marine education campus by the Atlantic, with a training vessel and rugged Newfoundland coastline.</desc>
+<title id="title">Illustrated maritime academy campus in Varna</title><desc id="desc">A refined editorial illustration of a maritime academy campus by the Black Sea, with a training vessel and coastal landscape.</desc>
 <defs>
  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#8ed4f2"/><stop offset=".68" stop-color="#f3d8b0"/><stop offset="1" stop-color="#f9c98d"/></linearGradient>
  <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#4b9dbb"/><stop offset="1" stop-color="#123d5a"/></linearGradient>
@@ -59,8 +59,8 @@
  <g fill="#3c7487"><rect x="128" y="2" width="20" height="15" rx="2"/><rect x="157" y="2" width="20" height="15" rx="2"/><rect x="186" y="2" width="20" height="15" rx="2"/><rect x="215" y="2" width="20" height="15" rx="2"/></g>
  <path d="M25 82q80 16 170 8t145-8" stroke="#87d4e0" stroke-width="4" fill="none"/>
 </g>
-<!-- Canadian flag -->
-<g transform="translate(1055 400)"><path d="M0 0V125" stroke="#f4f0e4" stroke-width="5"/><path d="M4 4H90V60H4Z" fill="#fff"/><path d="M4 4H27V60H4ZM67 4H90V60H67Z" fill="#d74442"/><path d="m48 15 6 12 10-2-6 10 7 8-13-2-4 12-4-12-13 2 7-8-6-10 10 2Z" fill="#d74442"/></g>
+<!-- Bulgarian tricolour flag -->
+<g transform="translate(1055 400)"><path d="M0 0V125" stroke="#f4f0e4" stroke-width="5"/><path d="M4 4H90V60H4Z" fill="#fff"/><path d="M4 23H90V42H4Z" fill="#00966e"/><path d="M4 42H90V60H4Z" fill="#d62612"/></g>
 <!-- warm highlights -->
 <path d="M0 965q260-70 520-35t500-5 580 20v55H0Z" fill="#f4bd7c" opacity=".18"/>
 </svg>
